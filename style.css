@@ -1,0 +1,22 @@
+#item2 {
+    width: 100px;
+    height: 100px;
+    background-color:rgb(36, 5, 65);
+    color:rgb(164, 122, 202);
+    animation-name: minha-animacao;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+@keyframes minha-animacao { 
+    0% {
+        transform: translateX(0) rotate(0deg);
+    }
+    50% {
+        transform: translateX(500px);
+    }
+    100% {
+        transform: translateX(0) rotate(360deg);
+    }
+    
+}
